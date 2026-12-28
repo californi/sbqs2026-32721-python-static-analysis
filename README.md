@@ -14,7 +14,9 @@ Author order is taken from submission #32721. The first two authors' institution
 
 ## Download and structure
 
-Download `replication-package.zip` from this repository and extract it. The local deliverable contains the same package.
+Download the [source archive](https://anonymous.4open.science/api/repo/EstatisticadoArtigoMyeRai-FCFA/zip) from the anonymous repository recorded below. The source endpoint returned a readable ZIP with 11 files on 28 December 2026 (UTC).
+
+This GitHub revision serves as a documentation record. The listing below describes the identified preservation package. The linked source ZIP has its own layout and the identified ZIP is awaiting separate provenance and redistribution review.
 
 - `original/`: the eleven files downloaded from the already public anonymous archive, byte-for-byte preserved.
 - `documentation/`: derived inventory and reconciliation notes. They do not replace original observations or reconstruct historical decisions.
@@ -22,8 +24,8 @@ Download `replication-package.zip` from this repository and extract it. The loca
 
 Original public source: https://anonymous.4open.science/r/EstatisticadoArtigoMyeRai-FCFA/
 
-The anonymous service's public options reported last update 2026-07-14T00:33:54.892Z and expiration 2027-01-10T00:33:49.787Z. This identified copy was prepared on October 12, 2026. Source under study: https://github.com/httpie/cli/tree/3.2.4 . The archived reports are not a version-locked source checkout.
+Availability of the source archive depends on the anonymization service. This identified copy was prepared on October 12, 2026. Source under study: https://github.com/httpie/cli/tree/3.2.4 . The archived reports are not a version-locked source checkout.
 
 ## Reading the evidence
 
-See `documentation/ARTIFACT_NOTES.md` before using counts or scripts. Numerical representations and input filenames differ. The package supports inspection of preserved evidence; full reproduction and finalized quantitative claims require provenance confirmation. No analyzer was rerun and no new experiment or dataset was created during this preparation. Private manuscripts, review reports, author-review spreadsheets, and private correspondence are excluded.
+Readers who have access to the identified preservation package can consult its `documentation/ARTIFACT_NOTES.md` for the reconciliation notes. Numerical representations and input filenames differ. The package supports inspection of preserved evidence; full reproduction and finalized quantitative claims require provenance confirmation. No analyzer was rerun and no new experiment or dataset was created during this preparation. Private manuscripts, review reports, author-review spreadsheets, and private correspondence are excluded.
